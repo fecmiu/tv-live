@@ -158,10 +158,11 @@ CCTV-17农业农村,http://183.196.25.171:808/hls/93/index.m3u8
 延边卫视,https://srs.iyb983.cn/video/CYS/index.m3u8
 延边卫视,http://stream2.jlntv.cn/jlyb/sd/live.m3u8
 港澳台·精选,#genre#
-凤凰中文,http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
-凤凰资讯,http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8
+凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.m3u8
+凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
+凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8
 凤凰资讯,http://r.jdshipin.com/0Rp07
-凤凰资讯,http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
+凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 澳门卫视,http://61.244.22.4/ch1/ch1.live/playlist.m3u8
 TVB News,http://r.jdshipin.com/CkuBd
 TVBS-Asia,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
@@ -171,25 +172,21 @@ TVBS-Asia,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 卡酷少儿,http://[2409:8087:5e08:25::16]:6610/200000001898/460000089800010081/1.m3u8
 国际新闻,#genre#
 CNN International,http://edge02.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
-CNN International,https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
-CNN,https://tvsen6.aynaott.com/cnn/index.m3u8
-CNN,http://212.5.144.156:8080/cnn/index.m3u8
+CNN International,https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 BBC News,http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 BBC News,https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
-CNA,https://freem3u.xyz/api/live/play.m3u8?vid=112
+Sky News,https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
 Sky News,https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 Al Jazeera English,https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
-France 24 English,https://freem3u.xyz/api/live/play.m3u8?vid=10007
-France 24 English,https://freem3u.xyz/api/live/play.m3u8?vid=96
+France 24 English,https://france24.lls.pbs.org/index.m3u8
 DW English,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV08.m3u8
 DW English,https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
-Euronews English,https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
+Euronews English,https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
 Euronews English,https://dash4.antik.sk/live/test_euronews/playlist.m3u8
 NHK World-Japan,https://master.nhkworld.jp/nhkworld-tv/playlist/live.m3u8
 NHK World-Japan,https://cdn.pishow.tv/ott/live/455/master.m3u8
 Bloomberg TV Asia,https://bloomberg.com/media-manifest/streams/asia.m3u8
-Bloomberg TV Asia,http://210.210.155.37/dr9445/h/h03/index.m3u8
 Bloomberg TV,http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
 Bloomberg TV,https://bloomberg.com/media-manifest/streams/eu.m3u8
 CNBC,https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
@@ -197,6 +194,7 @@ CNBC,https://amg01079-nbcuuk-amg01079c1-samsung-es-1261.playouts.now.amagi.tv/pl
 ABC News Live,https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8
 ABC News Live,https://c.mjh.nz/abc-news.m3u8
 NBC News NOW,https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001
+CBS News 24/7,https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
 CBS News 24/7,https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8
 CGTN,https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 CGTN,https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
